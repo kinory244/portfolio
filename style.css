@@ -73,7 +73,7 @@ body { font-family:'Inter',sans-serif; background:#cccac4; display:flex; justify
 .misc-item::before { content:'—'; position:absolute; left:0; color:var(--accent); font-size:0.5rem; }
 
 /* GDPR */
-.gdpr { font-size:0.42rem; color:var(--sidebar-muted); opacity:0.5; line-height:1.5; margin-top:240px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.05); font-style:italic; }
+.gdpr { font-size:0.42rem; color:var(--sidebar-muted); opacity:0.5; line-height:1.5; margin-top:300px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.05); font-style:italic; }
 
 /* ═══ MAIN ═══ */
 .main { background:var(--main-bg);padding:0; }

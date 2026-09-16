@@ -14,10 +14,10 @@
     "birthPlace": "Naples, Italy",
     "livingIn": "Turin, Italy",
     "bio": [
-    "Aerospace engineer currently pursuing a PhD at Politecnico di Torino, with a multidisciplinary background in the discipline. My latest interest lies in understanding how pilots interact with complex cockpit systems, aiming to improve safety and human–system interaction in high-risk environments.",
-    "I enjoy entering unfamiliar technical domains, rapidly building a working understanding, and connecting ideas — particularly when the work can contribute to safer environments and a better relationship between technology and people. I tend to care about the process as much as the result, and about the people I do it with."
-    ]
-  },
+      "Aerospace engineer with a multidisciplinary background, currently pursuing a PhD at Politecnico di Torino. My research lies at the intersection of human factors, flight simulation, and knowledge engineering, exploring how pilots interact with complex cockpit systems to improve safety and understanding in high-risk environments.",
+      "I enjoy entering unfamiliar technical domains, rapidly building a solid understanding, and connecting ideas across disciplines. I am drawn to technological innovation that can make work environments safer and improve the relationship between technology and people. I care about the process as much as the outcome, and about the people I share it with." 
+      ]
+    },
 
   "contacts": [
     { "icon": "phone",   "value": "+39 334 728 1301" },
