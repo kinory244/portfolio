@@ -159,4 +159,24 @@ body { font-family:'Inter',sans-serif; background:#cccac4; display:flex; justify
 .cert-from { font-size:0.56rem;color:var(--text-light); }
 .cert-year { font-size:0.56rem;font-weight:600;color:var(--accent);white-space:nowrap; }
 
-@media print { body{background:none;padding:0} .cv-wrapper{box-shadow:none;max-width:none} }
+@page { size: A4 portrait; margin: 0; }
+
+@media print {
+  body { background:none; padding:0; zoom:0.82; }
+  .cv-wrapper { width:256.1mm; min-height:350mm; max-width:none; box-shadow:none; }
+  .cv { min-height:350mm; transform:scaleY(1.035); transform-origin:top; }
+  .sidebar { padding-bottom:12px; }
+  .sidebar-header { padding-top:20px; padding-bottom:12px; }
+  .sidebar-body { padding:4px 16px 0; }
+  .s-block { margin-bottom:12px; }
+  .gdpr { margin-top:24px; }
+  .main-header { padding:20px 26px 14px; }
+  .main-body { padding:10px 26px 18px; }
+  .sec { margin-bottom:14px; }
+  .edu { margin-bottom:8px; }
+  .exp, .vol { margin-bottom:10px; }
+  .skills-grid { margin-bottom:10px; }
+  .research-skills-group { margin-top:8px; }
+  .pub { margin-bottom:5px; }
+  .cert-row { margin-bottom:3px; }
+}
