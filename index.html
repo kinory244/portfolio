@@ -82,7 +82,7 @@ async function render(){
         ${d.misc.map(m=>`<div class="misc-item">${esc(m)}</div>`).join('')}
       </div>
 
-      <div class="gdpr">${esc(d.gdpr)}</div>
+      ${d.colophon?`<div class="colophon">${esc(d.colophon)}</div>`:''}
 
     </div>
   </aside>`;
@@ -125,6 +125,8 @@ async function render(){
       ${d.publications&&d.publications.length?`<div class="sec"><div class="sec-title"><span class="sec-dot"></span>Publications</div>${d.publications.map(p=>`<div class="pub"><div class="pub-top"><div class="pub-title">${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`:esc(p.title)}</div><span class="pub-year">${esc(p.year)}</span></div><div class="pub-venue">${esc(p.venue)}</div></div>`).join('')}</div>`:''}
 
       ${d.certifications&&d.certifications.length?`<div class="sec"><div class="sec-title"><span class="sec-dot"></span>Certifications</div>${d.certifications.map(c=>`<div class="cert-row"><div><span class="cert-name">${esc(c.title)}</span> <span class="cert-from">— ${esc(c.issuer)}</span></div><span class="cert-year">${esc(c.year)}</span></div>`).join('')}</div>`:''}
+
+      ${d.gdpr?`<div class="gdpr">${esc(d.gdpr)}</div>`:''}
 
     </div>
   </main>`;

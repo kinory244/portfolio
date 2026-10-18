@@ -72,8 +72,11 @@ body { font-family:'Inter',sans-serif; background:#cccac4; display:flex; justify
 .misc-item { font-size:0.58rem; color:var(--sidebar-text); margin-bottom:4px; padding-left:10px; position:relative; }
 .misc-item::before { content:'—'; position:absolute; left:0; color:var(--accent); font-size:0.5rem; }
 
+/* Colophon */
+.colophon { font-size:0.42rem; color:var(--sidebar-muted); opacity:0.5; line-height:1.5; margin-top:300px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.05); font-style:italic; }
+
 /* GDPR */
-.gdpr { font-size:0.42rem; color:var(--sidebar-muted); opacity:0.5; line-height:1.5; margin-top:300px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.05); font-style:italic; }
+.gdpr { font-size:0.54rem; color:var(--text-mid); line-height:1.5; margin-top:18px; padding-top:8px; border-top:1px solid var(--divider); font-style:italic; }
 
 /* ═══ MAIN ═══ */
 .main { background:var(--main-bg);padding:0; }
@@ -169,7 +172,8 @@ body { font-family:'Inter',sans-serif; background:#cccac4; display:flex; justify
   .sidebar-header { padding-top:20px; padding-bottom:12px; }
   .sidebar-body { padding:4px 16px 0; }
   .s-block { margin-bottom:12px; }
-  .gdpr { margin-top:24px; }
+  .colophon { margin-top:24px; }
+  .gdpr { margin-top:12px; }
   .main-header { padding:20px 26px 14px; }
   .main-body { padding:10px 26px 18px; }
   .sec { margin-bottom:14px; }

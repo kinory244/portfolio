@@ -168,5 +168,6 @@
   "Reading, cooking, coffee and museums"
 ],
 
-  "gdpr": "I hereby authorise the use of my personal data in accordance with the GDPR 679/16 — \"European regulation on the protection of personal data\". This CV has been personally designed and coded in HTML and CSS."
+  "gdpr": "I hereby authorise the processing of the personal data contained in this CV pursuant to Regulation (EU) 2016/679 (GDPR) and Italian Legislative Decree No. 196/2003, as amended by Legislative Decree No. 101/2018.",
+  "colophon": "This CV has been personally designed and coded in HTML and CSS."
 }
