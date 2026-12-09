@@ -11,42 +11,6 @@ I'm particularly fascinated by the cognitive processes behind human decision-mak
 This curiosity drives me to explore how psychological principles can be integrated into system design to make human–machine collaboration more intuitive and reliable.
 My approach draws on methods such as behavioral observation, cognitive task analysis, and usability evaluation to assess how people perform in demanding environments.
 
-I value interdisciplinary approaches that bridge psychology, design, and technology, and I'm motivated by the idea of creating smarter, more human-centered systems.
-
-...strengthening aviation #resilience and enhancing the sector's ability to respond to future challenges.
-
-
-      "Throughout my academic journey, I have explored diverse topics, enjoying the challenge of entering unfamiliar domains and connecting ideas across disciplines. Curiosity, dedication, and a strong drive for knowledge have guided me at every step. My doctoral research brings this approach to aviation. I study human factors to understand how operators' activities evolve as new cockpit subsystems and intelligent tools are introduced. I am drawn to applied research and to technological progress in two complementary directions: pushing current limits in demanding fields such as space, and managing the rapid changes technology brings to the workplace. I am especially interested in how people live and work alongside advanced technologies in complex, safety-critical environments."
-
-
-...aerospace safety research
-
- I am curious about investigating how people and intelligent systems work together in complex and safety-critical systems.
-
-I belong within our aviation industry: not simply in understanding how complex systems work, but in helping make them safer for the people who depend on them. Whether it be through experimental or operational research, or wherever my career takes me next.
-
-
-bio generica:
-Aerospace engineer with a multidisciplinary
-background, currently pursuing a PhD at
-Politecnico di Torino. My research lies at
-the intersection of human factors, flight
-simulation, and knowledge engineering,
-exploring how pilots interact with complex
-cockpit systems to improve safety and
-understanding in high-risk environments. I
-enjoy entering unfamiliar technical
-domains, rapidly building a solid
-understanding, and connecting ideas
-across disciplines. 
-I am drawn to
-technological innovation that can make
-work environments safer and improve the
-relationship between technology and
-people. I care about the process as much
-as the outcome, and about the people I
-share it with.
-
 
 bio x candidatura CIRA:
 Throughout my academic journey, I have explored diverse topics, enjoying the challenge of entering unfamiliar domains and connecting ideas across disciplines. Curiosity, dedication, and a strong drive for knowledge have guided me at every step.

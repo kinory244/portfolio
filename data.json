@@ -72,6 +72,7 @@
         "title": "Towards Reduced-Crew Operations in Civil Aviation: Monitoring and Assisting the Pilot",
         "subtitle": "Knowledge-Grounded Pilot Behaviour Monitoring and NLP-Based Flight Information Management"
       },
+      "grade": "Awarded with honours",
       "note": "Two approaches to pilot assistance: (1) behaviour monitoring via ontologies, multimodal activity recognition (eye-tracking, speech, avionics) and evidential reasoning; (2) NLP-based information management, fine-tuning BERT for NOTAM classification and prioritisation."
     },
     {
