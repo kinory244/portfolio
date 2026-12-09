@@ -97,7 +97,7 @@ async function render(){
 
       <div class="sec">
         <div class="sec-title"><span class="sec-dot"></span>Education</div>
-        ${d.education.map(e=>`<div class="edu"><div class="edu-top"><span class="edu-deg">${esc(e.degree)}</span><span class="edu-when">${esc(e.period)}</span></div><div class="edu-where">${esc(e.institution)}</div>${e.grade?`<div class="edu-grade">${esc(e.grade)}</div>`:''}${e.funding?`<div class="edu-funding">${esc(e.funding)}</div>`:''}${e.note?`<div class="edu-note">${escButAllowTags(e.note)}</div>`:''}</div>`).join('')}
+        ${d.education.map(e=>`<div class="edu"><div class="edu-top"><span class="edu-deg">${esc(e.degree)}</span><span class="edu-when">${esc(e.period)}</span></div><div class="edu-where">${esc(e.institution)}</div>${e.grade?`<div class="edu-grade">${esc(e.grade)}</div>`:''}${e.funding?`<div class="edu-funding">${esc(e.funding)}</div>`:''}${e.thesis?`<div class="edu-note">PhD Thesis: <strong>${esc(e.thesis.title)}</strong> - ${esc(e.thesis.subtitle)}</div>`:''}${e.note?`<div class="edu-note">${escButAllowTags(e.note)}</div>`:''}</div>`).join('')}
       </div>
 
       <div class="sec">

@@ -9,13 +9,12 @@
     "lastName": "Puca",
     "initials": "NP",
     "photo": "photo.jpg",
-    "title": "PhD Candidate — Aerospace Engineering",
+    "title": "PhD - Aerospace Engineering",
     "birthDate": "July 18, 1996",
     "birthPlace": "Naples, Italy",
     "livingIn": "Turin, Italy",
     "bio": [
-      "Throughout my academic journey, I have explored diverse topics, enjoying the challenge of entering unfamiliar domains and connecting ideas across disciplines. Curiosity, dedication, and a strong drive for knowledge have guided me at every step. My doctoral research brings this approach to aviation. I study human factors to understand how operators' activities evolve as new cockpit subsystems and intelligent tools are introduced. I am drawn to applied research and to technological progress in two complementary directions: pushing current limits in demanding fields such as space, and managing the rapid changes technology brings to the workplace. I am especially interested in how people live and work alongside advanced technologies in complex, safety-critical environments."
-    ]
+      "Aerospace engineer holding a PhD on human–automation interaction in the cockpit, combining human factors, flight simulation, and knowledge engineering to improve how commercial pilots understand and work alongside complex, increasingly intelligent systems. My academic path has spanned diverse topics, and each time I have been energized by entering unfamiliar domains and connecting ideas across disciplines. I pursue applied and theoretical research on how human operators work alongside advanced technologies, including AI, in complex, safety-critical environments. I value interdisciplinary approaches that bridge design needs and technology, and I am motivated by creating smarter, more human-centered systems, from aviation to any context where people and technology must operate as one team. Committed to enabling technological innovation by making it usable, safe, and effective in the operational contexts where it is deployed."    ]
     },
 
   "contacts": [
@@ -68,8 +67,12 @@
       "degree": "PhD in Aerospace Engineering",
       "institution": "Politecnico di Torino",
       "funding": "PNRR — DM 352 | Industrial partner: Leonardo S.p.A.",
-      "period": "Nov 2022 — Expected Dec 2026",
-      "note": "Development of knowledge-based support systems for pilot behavioural monitoring on the civilian flight deck, oriented to reduced-crew operations. Ontology-driven procedural modeling and multimodal pilot activity recognition validated through simulator-based flight testing."
+      "period": "Nov 2022 — Nov 2026",
+      "thesis": {
+        "title": "Towards Reduced-Crew Operations in Civil Aviation: Monitoring and Assisting the Pilot",
+        "subtitle": "Knowledge-Grounded Pilot Behaviour Monitoring and NLP-Based Flight Information Management"
+      },
+      "note": "Two approaches to pilot assistance: (1) behaviour monitoring via ontologies, multimodal activity recognition (eye-tracking, speech, avionics) and evidential reasoning; (2) NLP-based information management, fine-tuning BERT for NOTAM classification and prioritisation."
     },
     {
       "degree": "MSc in Aerospace Engineering",
@@ -130,10 +133,16 @@
 
   "publications": [
     {
-      "title": "Classification of NOTAMs for General and Scenario-Specific Applications Using Fine-Tuned BERT",
-      "venue": "Preprint (Preprints.org), submitted to MDPI Aerospace",
+      "title": "Towards Reduced-Crew Operations in Civil Aviation: Monitoring and Assisting the Pilot - Knowledge-Grounded Pilot Behaviour Monitoring and NLP-Based Flight Information Management",
+      "venue": "Doctoral thesis, Politecnico di Torino",
       "year": "2026",
-      "url": "https://www.preprints.org/manuscript/202610.0220"
+      "url": "https://iris.polito.it/handle/11583/3018783"
+    },
+    {
+      "title": "Classification of NOTAMs for General and Scenario-Specific Applications Using Fine-Tuned BERT",
+      "venue": "Aerospace 2026, 13, 1023",
+      "year": "2026",
+      "url": "https://doi.org/10.3390/aerospace13111023"
     },
     {
       "title": "Visual Monitoring Behavior in Dual- and Reduced-Crew Configurations During Abnormal Events",
